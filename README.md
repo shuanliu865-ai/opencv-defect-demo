@@ -5,9 +5,10 @@
 
 ## 效果
 
-| 原图 | 检测结果 |
-| --- | --- |
-| `samples/plate_01.png` | `output/05_result.png` |
+![检测结果](05_result.png)
+
+左图为原图 `samples/plate_01.png`，右图是检测结果；红框为判定出的缺陷，编号与面积见 `defects.csv`。
+
 
 检测到 3 处暗缺陷（划痕、暗斑、细划痕），输出位置、宽高、面积，并生成 `defects.csv` 明细。
 
