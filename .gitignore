@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+output/0[1-4]_*.png
+output/defects.csv
